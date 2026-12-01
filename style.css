@@ -1,0 +1,283 @@
+/* ===== CORES E FONTE ===== */
+:root {
+    --escuro: #1f2933;
+    --destaque: #f97316;
+    --destaque-escuro: #c2570c;
+    --fundo: #f3f4f6;
+    --branco: #ffffff;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--fundo);
+    color: var(--escuro);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: var(--escuro);
+}
+
+.navbar-brand {
+    color: var(--branco) !important;
+    font-weight: 700;
+}
+
+.navbar-brand i {
+    color: var(--destaque);
+}
+
+.btn-carrinho {
+    position: relative;
+    color: var(--branco);
+    font-size: 1.4rem;
+}
+
+.btn-carrinho .badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: var(--destaque);
+    font-size: 0.7rem;
+    border-radius: 50%;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    padding: 90px 0;
+    color: var(--branco);
+    background: linear-gradient(rgba(17, 24, 39, 0.82), rgba(17, 24, 39, 0.82)),
+        url("https://adsorganico.com.br/digitb/8/181-melhor-distribuidora-de-auto-pe-as-em-s-o-paulo-para-oficinas-e-lojas-2026-06-01-8-1200.webp")
+}
+
+.banner h1 {
+    color: var(--branco);
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 20px 0 10px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.banner p {
+    color: #e5e7eb;
+}
+
+.banner .tag {
+    background-color: var(--destaque);
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 576px) {
+    .banner h1 {
+        font-size: 2rem;
+    }
+}
+
+/* ===== BOTÃO PADRÃO ===== */
+.btn-loja {
+    background-color: var(--destaque);
+    color: var(--branco);
+    border-radius: 14px;
+    padding: 10px 24px;
+    font-weight: 600;
+}
+
+.btn-loja:hover {
+    background-color: var(--destaque-escuro);
+    color: var(--branco);
+}
+
+/* ===== CARDS DO CATÁLOGO ===== */
+.titulo-secao {
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.card-loja {
+    background-color: var(--branco);
+    border: none;
+    border-radius: 20px;
+    padding: 12px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-loja:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(31, 41, 51, 0.15);
+}
+
+.card-loja img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: contain;
+    background-color: #fff;
+    border-radius: 16px;
+}
+
+.card-loja .card-body {
+    padding: 12px 4px 4px;
+}
+
+.categoria {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    background-color: var(--escuro);
+    color: var(--branco);
+    padding: 2px 10px;
+    border-radius: 20px;
+    margin-bottom: 6px;
+}
+
+.preco {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.btn-add {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--destaque);
+    color: var(--branco);
+    font-size: 1.2rem;
+}
+
+/* ===== MODAL ===== */
+.modal-content {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.modal-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: contain;
+    background-color: #fff;
+}
+
+.btn-fechar {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background-color: var(--branco);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.modal-footer {
+    border-top: none;
+}
+
+/* ===== QUANTIDADE (modal e carrinho) ===== */
+.quantidade {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+}
+
+.btn-qtd {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background-color: var(--branco);
+}
+
+.btn-qtd:hover {
+    background-color: var(--destaque);
+    color: var(--branco);
+}
+
+/* ===== CARRINHO ===== */
+.offcanvas {
+    background-color: var(--fundo);
+}
+
+.item-carrinho {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--branco);
+    border-radius: 16px;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.item-carrinho img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.carrinho-rodape {
+    padding: 20px;
+    background-color: var(--branco);
+}
+
+.aviso {
+    font-size: 0.8rem;
+    margin-bottom: 12px;
+}
+/* ===== RODAPÉ ===== */
+.rodape {
+    background-color: var(--escuro);
+    color: #d1d5db;
+    padding: 50px 0 20px;
+    margin-top: 40px;
+    border-top: 4px solid var(--destaque);
+}
+
+.rodape-titulo {
+    color: var(--branco);
+    font-weight: 700;
+}
+
+.rodape-titulo i,
+.rodape-texto i {
+    color: var(--destaque);
+}
+
+.rodape-subtitulo {
+    color: var(--branco);
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.rodape-texto {
+    font-size: 0.9rem;
+}
+
+.rodape-texto li {
+    margin-bottom: 8px;
+}
+
+.rodape a {
+    color: #d1d5db;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    color: var(--destaque);
+}
+
+.rodape-linha {
+    border-color: rgba(255, 255, 255, 0.15);
+    margin: 30px 0 16px;
+}
+
+.rodape-copy {
+    text-align: center;
+    font-size: 0.8rem;
+    margin: 0;
+}
